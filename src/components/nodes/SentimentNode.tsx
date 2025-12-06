@@ -10,6 +10,7 @@ const SentimentNode = memo(({ data, selected }: NodeProps) => {
       icon={Brain}
       color="border-node-sentiment bg-node-sentiment/30"
       selected={selected}
+      shape="circle"
     >
       <p>Query: <span className="font-medium">{(data.query as string) || "Not set"}</span></p>
       <p>Source: <span className="font-medium">{(data.source as string) || "twitter"}</span></p>

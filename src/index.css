@@ -1,110 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
-
 @layer base {
   :root {
-    /* Talus Vision Theme */
-    --background: 50 100% 92%; /* #FFFBD9 - Pastel yellow canvas */
-    --foreground: 216 50% 10%; /* Dark navy text */
+    /* Google Antigravity Theme */
+    --background: 0 0% 100%; /* #FFFFFF */
+    --foreground: 220 13% 13%; /* #202124 */
 
     --card: 0 0% 100%;
-    --card-foreground: 216 50% 10%;
+    --card-foreground: 220 13% 13%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 216 50% 10%;
+    --popover-foreground: 220 13% 13%;
 
-    /* Pink navbar color */
-    --primary: 0 60% 88%; /* #F8C7C7 */
-    --primary-foreground: 216 50% 10%;
+    /* Google Blue */
+    --primary: 217 89% 61%; /* #1a73e8 */
+    --primary-foreground: 0 0% 100%;
 
-    /* Teal accent */
-    --secondary: 168 70% 87%; /* #C6F5EF */
-    --secondary-foreground: 216 50% 10%;
+    /* Google Green/Teal accent */
+    --secondary: 146 66% 35%; /* #34a853 approx */
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 50 50% 90%;
-    --muted-foreground: 216 20% 40%;
+    --muted: 210 17% 98%; /* #f8f9fa */
+    --muted-foreground: 215 14% 34%; /* #5f6368 */
 
-    /* Teal for accents */
-    --accent: 168 70% 87%;
-    --accent-foreground: 216 50% 10%;
+    --accent: 217 89% 96%; /* Light blue tint */
+    --accent-foreground: 217 89% 61%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 50 30% 85%;
-    --input: 50 30% 85%;
-    --ring: 168 70% 60%;
+    --border: 214 13% 90%; /* #dadce0 */
+    --input: 214 13% 90%;
+    --ring: 217 89% 61%;
 
-    --radius: 0.75rem;
+    --radius: 0.5rem;
 
-    /* Custom colors for OnTrade */
-    --canvas: 50 100% 92%; /* #FFFBD9 */
-    --navbar: 0 60% 88%; /* #F8C7C7 */
-    --sidebar: 216 50% 10%; /* #0B1220 */
+    /* Custom colors for OnTrade - Adapted */
+    --canvas: 0 0% 100%;
+    --navbar: 0 0% 100%;
+    --sidebar: 220 13% 13%;
     --sidebar-foreground: 0 0% 95%;
-    --teal: 168 70% 87%; /* #C6F5EF */
-    --teal-dark: 168 60% 40%;
-    --navy: 216 50% 10%;
-    --pink-light: 0 70% 95%;
-    --yellow-light: 50 100% 95%;
+    --teal: 146 66% 35%; /* Replaced with Google Greenish */
+    --teal-dark: 146 66% 25%;
+    --navy: 220 13% 13%;
+    --pink-light: 4 90% 98%; /* Subtle red tint if needed */
+    --yellow-light: 45 100% 98%;
 
-    /* Node colors */
-    --node-price: 142 70% 85%;
-    --node-sentiment: 280 60% 85%;
-    --node-ai: 200 80% 85%;
-    --node-compare: 45 90% 85%;
-    --node-swap: 168 70% 85%;
-    --node-delay: 0 60% 88%;
+    /* Node colors - Muted Google colors */
+    --node-price: 146 66% 90%;
+    --node-sentiment: 250 60% 90%;
+    --node-ai: 217 89% 90%;
+    --node-compare: 45 90% 90%;
+    --node-swap: 146 66% 90%;
+    --node-delay: 4 90% 90%;
 
-    /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(50 100% 92%) 0%, hsl(0 60% 95%) 50%, hsl(168 70% 95%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(50 50% 98%) 100%);
-    --gradient-teal: linear-gradient(135deg, hsl(168 70% 87%) 0%, hsl(168 60% 70%) 100%);
+    /* Gradients - Subtle or removed for clean look */
+    --gradient-hero: linear-gradient(180deg, #FFFFFF 0%, #F8F9FA 100%);
+    --gradient-card: linear-gradient(180deg, #FFFFFF 0%, #F8F9FA 100%);
+    --gradient-teal: linear-gradient(135deg, #1a73e8 0%, #4285f4 100%);
 
-    /* Shadows */
-    --shadow-sm: 0 2px 8px hsl(216 50% 10% / 0.05);
-    --shadow-md: 0 4px 16px hsl(216 50% 10% / 0.08);
-    --shadow-lg: 0 8px 32px hsl(216 50% 10% / 0.12);
-    --shadow-node: 0 4px 20px hsl(216 50% 10% / 0.1);
-    --shadow-glow: 0 0 20px hsl(168 70% 60% / 0.3);
+    /* Shadows - Soft Google-like shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(60,64,67,0.3), 0 1px 3px 1px rgba(60,64,67,0.15);
+    --shadow-md: 0 1px 3px 0 rgba(60,64,67,0.3), 0 4px 8px 3px rgba(60,64,67,0.15);
+    --shadow-lg: 0 2px 6px 2px rgba(60,64,67,0.15), 0 1px 2px 0 rgba(60,64,67,0.3);
+    --shadow-node: 0 1px 2px 0 rgba(60,64,67,0.3);
+    --shadow-glow: 0 0 20px rgba(26, 115, 232, 0.3);
   }
 
   .dark {
-    --background: 216 50% 8%;
-    --foreground: 50 50% 95%;
+    --background: 220 13% 13%;
+    --foreground: 0 0% 100%;
 
-    --card: 216 45% 12%;
-    --card-foreground: 50 50% 95%;
+    --card: 220 13% 16%;
+    --card-foreground: 0 0% 100%;
 
-    --popover: 216 45% 12%;
-    --popover-foreground: 50 50% 95%;
+    --popover: 220 13% 16%;
+    --popover-foreground: 0 0% 100%;
 
-    --primary: 0 60% 75%;
-    --primary-foreground: 216 50% 10%;
+    --primary: 217 89% 61%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 168 60% 35%;
-    --secondary-foreground: 50 50% 95%;
+    --secondary: 146 66% 35%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 216 40% 18%;
-    --muted-foreground: 50 30% 70%;
+    --muted: 220 13% 20%;
+    --muted-foreground: 215 14% 65%;
 
-    --accent: 168 60% 35%;
-    --accent-foreground: 50 50% 95%;
+    --accent: 220 13% 20%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 216 40% 20%;
-    --input: 216 40% 20%;
-    --ring: 168 60% 50%;
+    --border: 220 13% 25%;
+    --input: 220 13% 25%;
+    --ring: 217 89% 61%;
 
-    --canvas: 216 45% 10%;
-    --navbar: 216 50% 15%;
-    --sidebar: 216 55% 6%;
-    --sidebar-foreground: 50 50% 95%;
+    --canvas: 220 13% 10%;
+    --navbar: 220 13% 13%;
+    --sidebar: 220 13% 10%;
+    --sidebar-foreground: 0 0% 95%;
   }
 }
 

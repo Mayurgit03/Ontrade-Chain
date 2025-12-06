@@ -200,29 +200,30 @@ const PropertiesPanel = ({ node, updateNodeData, onClose }: PropertiesPanelProps
   };
 
   return (
-    <aside className="w-72 bg-card border-l border-border p-4 overflow-y-auto">
+    <aside className="w-80 bg-[#1e293b] border-l border-white/10 p-4 overflow-y-auto">
       <div className="flex items-center justify-between mb-4">
-        <h3 className="font-display font-semibold text-navy">{getNodeTitle()}</h3>
-        <Button variant="ghost" size="icon" onClick={onClose}>
+        <h3 className="font-display font-semibold text-white">{getNodeTitle()}</h3>
+        <Button variant="ghost" size="icon" onClick={onClose} className="text-white/60 hover:text-white hover:bg-white/10">
           <X className="w-4 h-4" />
         </Button>
       </div>
 
-      <div className="space-y-4">
+      <div className="space-y-4 [&_label]:text-white/80 [&_input]:bg-[#0f172a] [&_input]:border-white/10 [&_input]:text-white [&_input]:placeholder:text-white/40 [&_button]:bg-[#0f172a] [&_button]:border-white/10 [&_button]:text-white">
         <div className="space-y-2">
-          <Label>Label</Label>
+          <Label className="text-white/80">Label</Label>
           <Input
             value={node.data.label as string}
             onChange={(e) => updateNodeData(node.id, { label: e.target.value })}
             placeholder="Node label"
+            className="bg-[#0f172a] border-white/10 text-white placeholder:text-white/40"
           />
         </div>
 
         {renderFields()}
       </div>
 
-      <div className="mt-6 pt-4 border-t border-border">
-        <p className="text-xs text-muted-foreground">
+      <div className="mt-6 pt-4 border-t border-white/10">
+        <p className="text-xs text-white/50">
           Node ID: {node.id}
         </p>
       </div>

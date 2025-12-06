@@ -1,0 +1,74 @@
+{
+  "workflows": [
+    {
+      "id": "1",
+      "name": "Workflow 1",
+      "nodes": [
+        {
+          "id": "1",
+          "type": "getPrice",
+          "position": {
+            "x": 100,
+            "y": 200
+          },
+          "data": {
+            "token": "ETH",
+            "label": "Get ETH Price"
+          },
+          "measured": {
+            "width": 200,
+            "height": 104
+          }
+        },
+        {
+          "id": "2",
+          "type": "sentiment",
+          "position": {
+            "x": 400,
+            "y": 150
+          },
+          "data": {
+            "query": "ETH market",
+            "label": "Twitter Sentiment"
+          },
+          "measured": {
+            "width": 220,
+            "height": 220
+          }
+        },
+        {
+          "id": "3",
+          "type": "aiReason",
+          "position": {
+            "x": 700,
+            "y": 200
+          },
+          "data": {
+            "provider": "OpenAI",
+            "label": "AI Decision"
+          },
+          "measured": {
+            "width": 220,
+            "height": 220
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "e1-2",
+          "source": "1",
+          "target": "2",
+          "animated": true
+        },
+        {
+          "id": "e2-3",
+          "source": "2",
+          "target": "3",
+          "animated": true
+        }
+      ],
+      "walletAddress": "",
+      "updatedAt": "2025-12-06T20:08:46.569Z"
+    }
+  ]
+}

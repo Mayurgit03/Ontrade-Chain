@@ -10,6 +10,7 @@ const CompareNode = memo(({ data, selected }: NodeProps) => {
       icon={GitCompare}
       color="border-node-compare bg-node-compare/30"
       selected={selected}
+      shape="diamond"
     >
       <p>Condition: <span className="font-medium">{data.operator as string} {data.threshold as number}%</span></p>
     </NodeWrapper>

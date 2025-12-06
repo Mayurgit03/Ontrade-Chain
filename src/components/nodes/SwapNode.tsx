@@ -10,6 +10,7 @@ const SwapNode = memo(({ data, selected }: NodeProps) => {
       icon={ArrowLeftRight}
       color="border-node-swap bg-node-swap/30"
       selected={selected}
+      shape="square"
     >
       <p>Pair: <span className="font-medium">{data.pair as string || "ETH/USDT"}</span></p>
       {(data.amount as number) > 0 && (

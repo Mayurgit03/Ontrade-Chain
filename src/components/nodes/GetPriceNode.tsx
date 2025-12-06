@@ -10,6 +10,7 @@ const GetPriceNode = memo(({ data, selected }: NodeProps) => {
       icon={TrendingUp}
       color="border-node-price bg-node-price/30"
       selected={selected}
+      shape="rectangle"
     >
       <p>Token: <span className="font-medium">{data.token as string || "ETH"}</span></p>
     </NodeWrapper>

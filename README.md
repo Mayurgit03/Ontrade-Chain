@@ -1,73 +1,208 @@
-# Welcome to your Lovable project
+# 🚀 OnTrade Chain – AI-Powered On-Chain Trading Automation Platform
 
-## Project info
+OnTrade Chain is a visual, n8n-style workflow builder for creating automated crypto trading strategies.
+Users build strategies using drag-and-drop nodes (price, indicators, sentiment, AI decision, buy/sell actions), and an AI agent executes them automatically on-chain.
 
-**URL**: https://lovable.dev/projects/5f864fec-ab91-4ba5-b9b5-28e87521c2b2
+This platform combines no-code automation, AI reasoning (ASI), decentralized execution, and smart contract logging, allowing anyone to create, deploy, and share automated trading logic.
 
-## How can I edit this code?
+## 🌟 Key Features
 
-There are several ways of editing your application.
+### 🔹 Visual Workflow Builder (n8n-style)
 
-**Use Lovable**
+Create trading strategies visually using modular nodes:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/5f864fec-ab91-4ba5-b9b5-28e87521c2b2) and start prompting.
+- **Market Data Node** (Price, RSI, Moving Averages)
+- **Indicator Node**
+- **AI Reason Node** (Buy / Sell / Hold)
+- **Condition Node** (If/Else)
+- **Action Node** (Buy, Sell, Swap)
+- **Delay / Cooldown**
+- **Notify Node**
+- **Logging Node**
 
-Changes made via Lovable will be committed automatically to this repo.
+### 🔹 AI-Powered Trading Agent
 
-**Use your preferred IDE**
+Uses ASI (ASI1.ai) to:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Understand natural-language strategies
+- Convert text into structured JSON workflows
+- Analyze market data
+- Generate signals
+- Build orders
+- Execute trades
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### 🔹 On-Chain Strategy Registry
 
-Follow these steps:
+Every strategy is stored on-chain using:
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- `createStrategy(flowHash)`
+- `toggleStrategy(id, state)`
+- `logExecution(id, message)`
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Ensures transparency, immutability, and user ownership.
 
-# Step 3: Install the necessary dependencies.
-npm i
+### 🔹 Strategy Marketplace
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Users can:
+
+- Publish strategies
+- Sell strategies
+- Clone workflows
+- Browse trending or profitable flows
+- View strategy performance
+
+### 🔹 24/7 Automated Execution
+
+The backend agent:
+
+- Fetches market data
+- Evaluates strategy conditions
+- Calls AI Reason Node
+- Executes trades on-chain
+- Logs execution
+- Runs continuously
+
+## 🧠 Example Workflow
+
+```
+[Fetch Market Data]
+        ↓
+[Analyze Indicators (RSI, MA)]
+        ↓
+[AI Reason Node → BUY]
+        ↓
+[Build Order Payload]
+        ↓
+[Execute Trade]
+        ↓
+[Log Execution On-Chain]
+```
+
+## 🔧 Tech Stack
+
+### Frontend
+- Next.js / React
+- Tailwind CSS
+- React Flow
+- WalletConnect / MetaMask
+- Zustand / Redux
+
+### Backend
+- Node.js
+- Express / Fastify
+- Cron agents
+- ASI API integration
+- Binance / Market Data APIs
+
+### Smart Contracts
+- Solidity
+- Hardhat
+- StrategyRegistry.sol
+- Ethers.js
+
+### AI Integration
+- ASI API (asi1.ai)
+- Natural-language → Strategy JSON parser
+- AI Reasoning Core
+
+## 📦 Folder Structure
+
+```
+/frontend
+/backend
+/smart-contracts
+   /contracts
+      StrategyRegistry.sol
+   /scripts
+/database
+/agents
+```
+
+## 🔐 Smart Contract (StrategyRegistry) Summary
+
+**Stores:**
+- Strategy owner
+- Flow hash
+- Active state
+- Execution logs
+
+**Provides:**
+- `createStrategy()`
+- `toggleStrategy()`
+- `logExecution()`
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone the repo
+```bash
+git clone https://github.com/Mayurgit03/Ontrade-Chain.git
+```
+
+### 2️⃣ Install dependencies
+
+**Frontend:**
+```bash
+cd frontend
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+**Backend:**
+```bash
+cd backend
+npm install
+npm run dev
+```
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+**Contracts:**
+```bash
+cd smart-contracts
+npm install
+npx hardhat compile
+```
 
-**Use GitHub Codespaces**
+### 3️⃣ Deploy contract
+```bash
+npx hardhat run scripts/deploy.js --network sepolia
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### 4️⃣ Add environment variables
+```env
+RPC_URL=
+PRIVATE_KEY=
+REGISTRY_ADDRESS=
+ASI_API_KEY=
+```
 
-## What technologies are used for this project?
+## 🌍 Marketplace Features
 
-This project is built with:
+- Upload strategy JSON
+- Auto-generate flow preview
+- Sell strategy for price
+- Clone strategies
+- Download template
+- Author-based listings
+- Performance overview
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## 🛠️ Future Enhancements
 
-## How can I deploy this project?
+- Backtesting engine
+- Copy trading with revenue sharing
+- Multi-chain support
+- DeFi protocol integrations
+- AI-optimized strategies
+- Mobile version
+- Strategy NFTs
 
-Simply open [Lovable](https://lovable.dev/projects/5f864fec-ab91-4ba5-b9b5-28e87521c2b2) and click on Share -> Publish.
+## 🤝 Contributing
 
-## Can I connect a custom domain to my Lovable project?
+Pull requests are welcome!
+Please open an issue to discuss any major changes before submitting PRs.
 
-Yes, you can!
+## 📜 License
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+MIT License
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+Built with ❤️ by the OnTrade Team

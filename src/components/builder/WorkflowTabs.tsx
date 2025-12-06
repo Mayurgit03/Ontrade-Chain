@@ -21,7 +21,7 @@ const WorkflowTabs = ({
   addWorkflow,
 }: WorkflowTabsProps) => {
   return (
-    <div className="h-10 bg-card border-b border-border flex items-center px-2 gap-1">
+    <div className="h-10 bg-[#1e293b] border-b border-white/10 flex items-center px-2 gap-1">
       {workflows.map((workflow) => (
         <button
           key={workflow.id}
@@ -29,8 +29,8 @@ const WorkflowTabs = ({
           className={cn(
             "h-8 px-4 rounded-lg text-sm font-medium transition-all flex items-center gap-2",
             activeWorkflow === workflow.id
-              ? "bg-teal text-navy"
-              : "text-muted-foreground hover:text-foreground hover:bg-muted"
+              ? "bg-[#46cf78] text-white"
+              : "text-white/60 hover:text-white hover:bg-white/10"
           )}
         >
           {workflow.name}
@@ -43,7 +43,7 @@ const WorkflowTabs = ({
       <Button
         variant="ghost"
         size="icon"
-        className="w-8 h-8 rounded-lg"
+        className="w-8 h-8 rounded-lg text-white/60 hover:text-white hover:bg-white/10"
         onClick={addWorkflow}
       >
         <Plus className="w-4 h-4" />

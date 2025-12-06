@@ -10,6 +10,7 @@ const DelayNode = memo(({ data, selected }: NodeProps) => {
       icon={Timer}
       color="border-node-delay bg-node-delay/30"
       selected={selected}
+      shape="oval"
     >
       <p>Wait: <span className="font-medium">{data.seconds as number || 60}s</span></p>
     </NodeWrapper>
